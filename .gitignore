@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.log
+.env
+artifacts/
+playwright-report/
+playwright/.cache/
+pytest_cache/

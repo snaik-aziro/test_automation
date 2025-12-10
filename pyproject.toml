@@ -1,0 +1,40 @@
+[project]
+name = "amazon-playwright-pom"
+version = "0.1.0"
+description = "Python Playwright UI automation framework for Amazon India login using POM and Pytest."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Automation Engineer" }
+]
+dependencies = [
+  "playwright>=1.48.0",
+  "pytest>=8.0.0",
+  "python-dotenv>=1.0.0",
+  "pytest-html>=4.1.1"
+]
+
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = """
+  -q
+  --disable-warnings
+  --html=reports/playwright-report.html
+  --self-contained-html
+"""
+testpaths = [
+  "tests",
+]
+markers = [
+  "ui: marks UI tests that require Playwright",
+  "smoke: critical path checks"
+]

@@ -1,0 +1,11 @@
+{
+  "blank_email_error": "Enter your email or mobile phone number",
+  "malformed_identifier": {
+    "value": "not-an-email",
+    "expected_substring": "Enter a valid email address"
+  },
+  "unknown_identifier": {
+    "value": "invalid_email_automation@example.com",
+    "expected_substring": "We cannot find an account with that email address"
+  }
+}
